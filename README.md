@@ -27,9 +27,9 @@ System & Test Engineer at **TÜBİTAK BİLGEM** specializing in system verificat
 | [Yds-Ai-Vocabulary-App](https://github.com/halukcansarioz/Yds-Ai-Vocabulary-App) | AI-powered YDS vocabulary learning and practice application | React, FastAPI, SQLite, AI |
 | [WhatsApp-Privacy-Suite](https://github.com/halukcansarioz/WhatsApp-Privacy-Suite) | Automated WhatsApp privacy and message management suite | Python, JavaScript, Playwright, Studio UI, Automation |
 | [Qa-Test-Automation-Suite](https://github.com/halukcansarioz/Qa-Test-Automation-Suite) | QA / Test Automation | Python, pytest, Playwright, Docker, CI |
-| [FastAPI-Docker-CI-Starter](https://github.com/halukcansarioz/FastAPI-Docker-CI-Starter) | FastAPI Microservice & CI Template | Python, FastAPI, pytest, Docker, CI |
-| [AdimPlan-EdTech-SaaS](https://github.com/halukcansarioz/AdimPlan-EdTech-SaaS) | İvme Akademi — Multi-Tenant EdTech Coaching SaaS | PostgreSQL, Supabase RLS, FastAPI, Optical Parser, pytest, Live MVP |
-
+| [Fastapi-Docker-Ci-Starter](https://github.com/halukcansarioz/Fastapi-Docker-Ci-Starter) | FastAPI Microservice & CI Template | Python, FastAPI, pytest, Docker, CI |
+| [Adimplan-Edtech-Saas](https://github.com/halukcansarioz/Adimplan-Edtech-Saas) | İvme Akademi — Multi-Tenant EdTech Coaching SaaS | PostgreSQL, Supabase RLS, FastAPI, Optical Parser, pytest, Live MVP |
+| [Uav-Hybrid-Path-Planning](https://github.com/halukcansarioz/Uav-Hybrid-Path-Planning) | 3D UAV path planning with PSO/GA, B-spline refinement (L-BFGS-B), and clearance validation | Python, SciPy, PSO/GA, B-spline, GIS, CI |
 ---
 
 ## Tech Stack
