@@ -1,3 +1,4 @@
+![Haluk Can Sarıöz — System & Test Engineer](watermarked_img_15134262954081514553.jpg)
 # Haluk Can Sarıöz
 
 **System & Test Engineer @ TÜBİTAK BİLGEM | Computer Vision, AI & Test Automation | Computer Engineering, Ankara University**
