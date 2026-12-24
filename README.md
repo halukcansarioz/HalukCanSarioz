@@ -30,6 +30,8 @@ System & Test Engineer at **TÜBİTAK BİLGEM** specializing in system verificat
 | [Fastapi-Docker-Ci-Starter](https://github.com/halukcansarioz/Fastapi-Docker-Ci-Starter) | FastAPI Microservice & CI Template | Python, FastAPI, pytest, Docker, CI |
 | [Adimplan-Edtech-Saas](https://github.com/halukcansarioz/Adimplan-Edtech-Saas) | İvme Akademi — Multi-Tenant EdTech Coaching SaaS | PostgreSQL, Supabase RLS, FastAPI, Optical Parser, pytest, Live MVP |
 | [Uav-Hybrid-Path-Planning](https://github.com/halukcansarioz/Uav-Hybrid-Path-Planning) | 3D UAV path planning with PSO/GA, B-spline refinement (L-BFGS-B), and clearance validation | Python, SciPy, PSO/GA, B-spline, GIS, CI |
+| [blm602-p13-wireless-connectivity-resilience](https://github.com/halukcansarioz/blm602-p13-wireless-connectivity-resilience) | Wireless network connectivity resilience analysis with Python/C++ parity testing and benchmarks | Python, C++, pytest, Graph Theory, CI |
+| [Emotion-Detection](https://github.com/halukcansarioz/Emotion-Detection) | Real-time facial emotion detection and classification using OpenCV, CNN, and TensorFlow | Python, OpenCV, TensorFlow, Keras, CNN |
 ---
 
 ## Tech Stack
@@ -37,7 +39,7 @@ System & Test Engineer at **TÜBİTAK BİLGEM** specializing in system verificat
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Python, TypeScript, JavaScript, SQL, C/C++ |
-| **AI & Computer Vision** | PyTorch, YOLOv8, ByteTrack, OpenCV, FinBERT, Scikit-learn |
+| **AI & Computer Vision** | PyTorch, YOLOv8, ByteTrack, OpenCV, FinBERT, Scikit-learn, TensorFlow, SciPy |
 | **Web & Backend** | React, Vite, FastAPI, Supabase, HTML/CSS |
-| **Testing & Automation** | Playwright, Pytest, System Verification & Validation |
-| **Tools & Databases** | Git, GitHub, Docker, SQLite, Linux |
+| **Testing & Automation** | Playwright, Pytest, System Verification & Validation, GitHub Actions CI |
+| **Tools & Databases** | Git, GitHub, Docker, SQLite, Linux, PostgreSQL |
