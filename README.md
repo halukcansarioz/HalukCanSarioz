@@ -4,7 +4,7 @@
 
 System & Test Engineer at **TÜBİTAK BİLGEM** specializing in system verification & validation, test automation, computer vision, and applied AI. Graduate of Ankara University Computer Engineering.
 
-[Portfolio](https://halukcansarioz.github.io/) • [LinkedIn](https://linkedin.com/in/halukcan-sarioz) • [Email](mailto:halukcansarioz19@gmail.com) • [X](https://twitter.com/ozhalukcan)
+[Portfolio](https://halukcansarioz.github.io/) • [LinkedIn](https://linkedin.com/in/halukcan-sarioz) • [Email](mailto:halukcansarioz19@gmail.com) • [X](https://x.com/OzHalukcan)
 
 ---
 
