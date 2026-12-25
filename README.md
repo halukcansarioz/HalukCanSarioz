@@ -27,8 +27,8 @@ System & Test Engineer at **TÜBİTAK BİLGEM** specializing in system verificat
 | [Wedding-Invitation](https://github.com/halukcansarioz/Wedding-Invitation) | Interactive digital wedding invitation PWA with real-time RSVP management | React, Vite, TypeScript, Supabase |
 | [Yds-Ai-Vocabulary-App](https://github.com/halukcansarioz/Yds-Ai-Vocabulary-App) | AI-powered YDS vocabulary learning and practice application | React, FastAPI, SQLite, AI |
 | [WhatsApp-Privacy-Suite](https://github.com/halukcansarioz/WhatsApp-Privacy-Suite) | Automated WhatsApp privacy and message management suite | Python, JavaScript, Playwright, Studio UI, Automation |
-| [Qa-Test-Automation-Suite](https://github.com/halukcansarioz/Qa-Test-Automation-Suite) | QA / Test Automation | Python, pytest, Playwright, Docker, CI |
-| [Fastapi-Docker-Ci-Starter](https://github.com/halukcansarioz/Fastapi-Docker-Ci-Starter) | FastAPI Microservice & CI Template | Python, FastAPI, pytest, Docker, CI |
+| [Qa-Test-Automation-Suite](https://github.com/halukcansarioz/Qa-Test-Automation-Suite) | Modular V&V and E2E test automation framework with smoke markers, configurable BASE_URL, and Docker CI | Python, pytest, Playwright, Docker, CI |
+| [Fastapi-Docker-Ci-Starter](https://github.com/halukcansarioz/Fastapi-Docker-Ci-Starter) | Production-ready FastAPI CRUD microservice template with Pydantic validation, pytest API tests, and Docker CI | Python, FastAPI, pytest, Docker, CI |
 | [Adimplan-Edtech-Saas](https://github.com/halukcansarioz/Adimplan-Edtech-Saas) | İvme Akademi — Multi-Tenant EdTech Coaching SaaS | PostgreSQL, Supabase RLS, FastAPI, Optical Parser, pytest, Live MVP |
 | [Uav-Hybrid-Path-Planning](https://github.com/halukcansarioz/Uav-Hybrid-Path-Planning) | 3D UAV path planning with PSO/GA, B-spline refinement (L-BFGS-B), and clearance validation | Python, SciPy, PSO/GA, B-spline, GIS, CI |
 | [blm602-p13-wireless-connectivity-resilience](https://github.com/halukcansarioz/blm602-p13-wireless-connectivity-resilience) | Wireless network connectivity resilience analysis with Python/C++ parity testing and benchmarks | Python, C++, pytest, Graph Theory, CI |
